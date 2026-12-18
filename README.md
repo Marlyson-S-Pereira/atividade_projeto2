@@ -42,3 +42,22 @@ Classroom até **13/12/2026 (domingo), às 23h59**.
 
 ---
 IFMA — Monte Castelo · Técnicas de Programação · Prof. Claudio Fernandes
+
+
+---
+
+## 📓 Registro de uso de IA (diário de bordo)
+
+**Data:** 18/12/2026
+**Ferramenta:** Claude (Anthropic)
+
+**Para que usei:**
+- Gerar uma base de implementação das classes `Equipamento`, `SensorTemperatura` e `GestorEquipamentos`, preenchendo os métodos do esqueleto fornecido.
+- Entender as decisões de projeto: `__eq__` comparando pelo código, uso de `Equipamento.total_criados` (atributo de classe) em vez de `self.`, e a validação antes de chamar `super().registrar_leitura()`.
+- Receber orientação sobre como rodar o projeto e publicar no GitHub.
+
+**O que eu fiz por conta própria:**
+- Copiei o código para o `equipamentos.py`, mantendo o docstring e as assinaturas originais, e rodei o `main.py` conferindo a saída esperada.
+- Testei casos extras no terminal: código duplicado (gera `ValueError`), busca de equipamento e `repr()`.
+- Percebi que o `repr` do sensor aparecia como `Equipamento(...)` e alterei o `__repr__` para usar `type(self).__name__`, passando a mostrar `SensorTemperatura(...)`.
+- Criei o repositório e publiquei o projeto no GitHub.
